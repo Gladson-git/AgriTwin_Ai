@@ -1,0 +1,16 @@
+{
+    "crop": "Corn",
+    "scientific_name": "Zea mays",
+    "ideal_moisture": 70,
+    "ideal_temperature": 25,
+    "ideal_ph": 6.2,
+    "growth_duration_days": 130,
+    "phases": {
+        "germination": {"duration": 8, "moisture_range": [75, 85], "temp_range": [24, 28]},
+        "seedling": {"duration": 15, "moisture_range": [70, 80], "temp_range": [22, 26]},
+        "vegetative": {"duration": 40, "moisture_range": [65, 75], "temp_range": [23, 27]},
+        "reproductive": {"duration": 35, "moisture_range": [60, 70], "temp_range": [24, 28]},
+        "maturation": {"duration": 25, "moisture_range": [55, 65], "temp_range": [22, 26]},
+        "harvest": {"duration": 7, "moisture_range": [50, 60], "temp_range": [20, 24]}
+    }
+}
